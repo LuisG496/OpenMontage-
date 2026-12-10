@@ -1,0 +1,9 @@
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+*.mp4
+*.mov
+*.mp3
+*.wav
+.DS_Store
