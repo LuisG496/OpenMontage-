@@ -13,6 +13,7 @@ Simple command-line tools to edit and automate short-form video (TikTok, Reels, 
 | `scripts/concat_clips.sh` | Une varios clips en un solo video. |
 | `scripts/extract_audio.sh` | Extrae el audio de un video a MP3. |
 | `scripts/trim.sh` | Recorta un fragmento entre dos tiempos. |
+| `scripts/cut_silence.sh` | Corta automáticamente los silencios (ideal para videos hablados). |
 
 ## Requisitos / Requirements
 
@@ -48,6 +49,10 @@ Más detalles en [docs/termux.md](docs/termux.md).
 
 # Recortar de 00:00:05 a 00:00:20
 ./scripts/trim.sh input/clip.mp4 00:00:05 00:00:20 output/recorte.mp4
+
+# Cortar silencios (opcional: umbral dB, silencio mínimo, margen)
+./scripts/cut_silence.sh input/clip.mp4 output/sin_silencios.mp4
+./scripts/cut_silence.sh input/clip.mp4 output/sin_silencios.mp4 -30 0.5 0.15
 ```
 
 ## Estructura / Structure
